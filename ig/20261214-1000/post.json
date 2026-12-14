@@ -1,0 +1,77 @@
+{
+  "id": "20261214-1000",
+  "topic": "Kenapa Indofilament: kapasitas hingga 5 ton per hari, pabrik di Tangerang",
+  "created": "2026-12-14T03:00:39.545Z",
+  "lang": "en",
+  "caption": "Scale matters when your production line cannot wait. At PT Indofilament Global Plastic, our modern nylon filament plant in Tangerang, Banten has a production capacity of up to 5 tons per day, serving domestic and export buyers since February 2026.\n\nWhy brand owners, distributors and importers choose us:\n\n✅ Stable high-volume output from modern filament machines\n✅ Recycled plastic raw materials, an eco-friendly choice\n✅ Custom filament, OEM and private label support\n✅ Colors from yellow, green, blue and pink to our Gold Series (Bright Gold and Copper Gold)\n\nVisit the factory in Jl. Perancis No.79, Dadap, Tangerang, or request a sample to test the quality for yourself.\n\nRequest a sample via WhatsApp +62 831-6591-3330 or DM us\n\n#broomfilament #brushfilament #nylonfilament #broommanufacturer #madeinindonesia #privatelabel #OEM #goldseries",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Why Indofilament",
+      "title": "Built for *Scale*, Rooted in Tangerang",
+      "lead": "Up to 5 tons per day from our modern factory in Tangerang, Banten.",
+      "bg": "home-hero-bg"
+    },
+    {
+      "type": "points",
+      "kicker": "Our Edge",
+      "title": "Why Brands Choose *Indofilament*",
+      "items": [
+        {
+          "t": "Scale Ready",
+          "d": "Production capacity of up to 5 tons per day for steady supply."
+        },
+        {
+          "t": "Modern Machines",
+          "d": "Fully operating since February 2026 with modern filament machines."
+        },
+        {
+          "t": "Recycled Material",
+          "d": "Made from recycled plastic raw materials, an eco-friendly choice."
+        },
+        {
+          "t": "Custom and OEM",
+          "d": "Custom filament, OEM and private label, with flexible colors and specs."
+        }
+      ],
+      "bg": ""
+    },
+    {
+      "type": "stats",
+      "kicker": "By the Numbers",
+      "title": "Capacity You Can *Plan On*",
+      "stats": [
+        {
+          "big": "5 Ton",
+          "small": "Production capacity per day"
+        },
+        {
+          "big": "2 Markets",
+          "small": "Domestic and export buyers"
+        },
+        {
+          "big": "Nagoya",
+          "small": "Nearly all bristles supplied"
+        },
+        {
+          "big": "Tangerang",
+          "small": "Factory in Banten, Indonesia"
+        }
+      ],
+      "note": "Indofilament has supplied nearly all Nagoya bristles since February 2026.",
+      "bg": "broom-bristles"
+    },
+    {
+      "type": "photo",
+      "kicker": "Our Factory",
+      "title": "Modern *Plant*, Ready to Scale",
+      "lead": "Visit us in Tangerang or request samples before you commit to a volume order.",
+      "photo": "factory-hall"
+    },
+    {
+      "type": "cta",
+      "title": "Let's Talk Filament",
+      "lead": "Request a sample via WhatsApp +62 831-6591-3330 or visit indofilamentglobalplastic.com"
+    }
+  ]
+}
