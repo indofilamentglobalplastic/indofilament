@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path');
 const puppeteer = require('puppeteer-core');
 const ROOT = path.join(__dirname, '..', '..');
 const IMG = 'file://' + path.join(ROOT, 'img').replace(/\\/g, '/') + '/';
-const FOTO = ['filament-colors', 'recycled-flakes', 'recycled-pellets', 'showroom-shelf', 'bristle-trio', 'bristle-trio-close', 'nagoya-wall', 'nagoya-brooms', 'bristle-bags', 'bright-gold', 'copper-gold', 'yellow', 'green', 'blue', 'pink', 'broom-bristles', 'brush-bristles', 'brush-bundles', 'brush-hero', 'brush-hero2', 'custom-oem', 'custom-samples', 'factory-hall', 'home-hero-bg', 'team'];
+const FOTO = ['filament-colors', 'recycled-flakes', 'recycled-pellets', 'showroom-shelf', 'bristle-trio', 'bristle-trio-close', 'nagoya-wall', 'nagoya-brooms', 'bristle-bags', 'bright-gold', 'copper-gold', 'yellow', 'green', 'blue', 'pink', 'broom-bristles', 'brush-bristles', 'brush-bundles', 'brush-hero', 'brush-hero2', 'custom-oem', 'custom-samples', 'factory-hall', 'home-hero-bg', 'team', 'nagoya-office', 'factory-forklift', 'factory-hanging', 'fishing-spool', 'badminton-racket', 'badminton-strings', 'badminton-fishing-combo', 'factory-floor', 'warehouse'];
 const WA = 'WhatsApp +62 831-6591-3330';
 
 const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');

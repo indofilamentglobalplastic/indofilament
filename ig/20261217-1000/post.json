@@ -1,0 +1,77 @@
+{
+  "id": "20261217-1000",
+  "topic": "Built for Scale, Rooted in Tangerang (artikel pabrik)",
+  "created": "2026-12-16T05:30:00.000Z",
+  "lang": "en",
+  "caption": "Built for scale, rooted in Tangerang. 🏭\n\nOur nylon filament factory has been in full operation since February 2026, with modern machines and capacity of up to 5 tons per day.\n\n✔ Domestic and export supply\n✔ Nylon filament from recycled plastic raw materials\n✔ Custom diameter, length, stiffness and color\n✔ OEM and private label\n\nRead the full story on our website (link in bio): indofilamentglobalplastic.com\nSamples via WhatsApp +62 831-6591-3330.\n\n#broomfilament #brushfilament #nylonfilament #madeinindonesia #privatelabel #OEM",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Our factory",
+      "title": "Built for *Scale*, Rooted in *Tangerang*",
+      "lead": "Inside the Indofilament nylon filament factory.",
+      "bg": "factory-forklift"
+    },
+    {
+      "type": "points",
+      "kicker": "What we run on",
+      "title": "Made for *Reliable* Supply",
+      "items": [
+        {
+          "t": "Modern filament machines",
+          "d": "In full operation since February 2026."
+        },
+        {
+          "t": "Up to 5 tons per day",
+          "d": "Steady volume for brush and broom makers."
+        },
+        {
+          "t": "Recycled raw material",
+          "d": "Eco-friendly nylon filament."
+        },
+        {
+          "t": "Custom, OEM, private label",
+          "d": "Diameter, length, stiffness and color."
+        }
+      ],
+      "bg": "brush-bundles"
+    },
+    {
+      "type": "stats",
+      "kicker": "At a glance",
+      "title": "The Plant in *Numbers*",
+      "stats": [
+        {
+          "big": "5 tons",
+          "small": "Capacity per day"
+        },
+        {
+          "big": "Feb 2026",
+          "small": "Full operation"
+        },
+        {
+          "big": "Export",
+          "small": "Domestic and export markets"
+        },
+        {
+          "big": "Tangerang",
+          "small": "Dadap, Kosambi, Banten"
+        }
+      ],
+      "note": "Factory visits are welcome.",
+      "bg": "factory-hanging"
+    },
+    {
+      "type": "photo",
+      "kicker": "Trusted supplier",
+      "title": "Trusted by an *Established* Brand",
+      "lead": "Supplying Nagoya by PT Benli Indonesia since 2026.",
+      "photo": "nagoya-office"
+    },
+    {
+      "type": "cta",
+      "title": "Visit Us or Request a Sample",
+      "lead": "Read the full article on our website or message us on WhatsApp +62 831-6591-3330."
+    }
+  ]
+}

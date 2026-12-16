@@ -1,0 +1,76 @@
+{
+  "id": "20261219-1000",
+  "topic": "Filamen nilon untuk senar badminton dan tali pancing (artikel)",
+  "created": "2026-12-16T05:30:00.000Z",
+  "lang": "en",
+  "caption": "One filament, many uses. 🏸🎣\n\nBeyond broom and brush bristles, our nylon filament can also be produced for badminton racket strings and fishing line.\n\n✔ Uniform diameter\n✔ Consistent quality batch to batch\n✔ Custom diameter and color, OEM and private label\n✔ Samples to test before you order\n\nPhotos: Stwiki22 and Vladimir Maftei via Wikimedia Commons, CC BY-SA 4.0 (cropped).\n\nRead the full article on our website (link in bio): indofilamentglobalplastic.com\nDiscuss your project on WhatsApp +62 831-6591-3330.\n\n#broomfilament #brushfilament #nylonfilament #madeinindonesia #privatelabel #OEM #fishingline #badminton",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "New application",
+      "title": "One *Filament*, Many *Uses*",
+      "lead": "Nylon filament for badminton strings and fishing line.",
+      "bg": "badminton-fishing-combo"
+    },
+    {
+      "type": "points",
+      "kicker": "Beyond bristles",
+      "title": "Same *Nylon*, New Products",
+      "items": [
+        {
+          "t": "Broom and brush bristles",
+          "d": "Our core product since day one."
+        },
+        {
+          "t": "Badminton strings",
+          "d": "Thin filament that must stay uniform."
+        },
+        {
+          "t": "Fishing line",
+          "d": "Nylon monofilament, strong for its diameter."
+        },
+        {
+          "t": "Custom specification",
+          "d": "Diameter and color agreed with you."
+        }
+      ],
+      "bg": "bristle-bags"
+    },
+    {
+      "type": "points",
+      "kicker": "What matters",
+      "title": "Why *Consistency* Decides",
+      "items": [
+        {
+          "t": "Even diameter",
+          "d": "Even feel across the racket and along the line."
+        },
+        {
+          "t": "Elasticity and strength",
+          "d": "Confirmed on samples for each application."
+        },
+        {
+          "t": "Batch to batch",
+          "d": "Buyers expect the same product every time."
+        },
+        {
+          "t": "Checked before shipping",
+          "d": "Every product passes quality control."
+        }
+      ],
+      "bg": "factory-hall"
+    },
+    {
+      "type": "photo",
+      "kicker": "Fishing line",
+      "title": "Even *Monofilament*, Spooled Clean",
+      "lead": "Uniform diameter spools and casts smoothly.",
+      "photo": "fishing-spool"
+    },
+    {
+      "type": "cta",
+      "title": "Discuss Your Project",
+      "lead": "Request a sample via WhatsApp +62 831-6591-3330 or visit us in Tangerang."
+    }
+  ]
+}

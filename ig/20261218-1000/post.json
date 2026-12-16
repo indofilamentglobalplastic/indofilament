@@ -1,0 +1,76 @@
+{
+  "id": "20261218-1000",
+  "topic": "Quality control: konsisten tiap batch (artikel QC)",
+  "created": "2026-12-16T05:30:00.000Z",
+  "lang": "en",
+  "caption": "Careful at every step. ✅\n\nA good sample proves little. What brush and broom makers need is the hundredth batch to look, feel and perform like the first. That is why every process is handled with care and every product must pass quality control before it ships.\n\n✔ Diameter, length, stiffness and color\n✔ Checked at each stage, not just at the end\n✔ Stable and consistent batch after batch\n\nFull article on our website (link in bio): indofilamentglobalplastic.com\nRequest a sample via WhatsApp +62 831-6591-3330.\n\n#broomfilament #brushfilament #nylonfilament #madeinindonesia #privatelabel #OEM",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Quality control",
+      "title": "Careful at *Every* Step",
+      "lead": "How we keep our filament stable and consistent.",
+      "bg": "factory-hanging"
+    },
+    {
+      "type": "points",
+      "kicker": "What we watch",
+      "title": "Four Things That *Must* Stay Equal",
+      "items": [
+        {
+          "t": "Diameter",
+          "d": "Decides how bristles pack into a tuft."
+        },
+        {
+          "t": "Length",
+          "d": "Decides flex and force at the tip."
+        },
+        {
+          "t": "Stiffness",
+          "d": "Decides what the brush can clean."
+        },
+        {
+          "t": "Color",
+          "d": "Protects shelf appeal and brand identity."
+        }
+      ],
+      "bg": "bristle-trio"
+    },
+    {
+      "type": "points",
+      "kicker": "Our approach",
+      "title": "Checked *Before* It Ships",
+      "items": [
+        {
+          "t": "Every process, carefully",
+          "d": "We pay attention at each stage of production."
+        },
+        {
+          "t": "Problems caught early",
+          "d": "Found where they start, not after the product is finished."
+        },
+        {
+          "t": "Final QC gate",
+          "d": "Every product must pass quality control before shipping."
+        },
+        {
+          "t": "Same result on reorder",
+          "d": "Also for custom and OEM specifications."
+        }
+      ],
+      "bg": "factory-hall"
+    },
+    {
+      "type": "photo",
+      "kicker": "Why it matters",
+      "title": "Consistency *Builds* Your Brand",
+      "lead": "Even tufts, fewer rejects, one consistent color.",
+      "photo": "brush-hero2"
+    },
+    {
+      "type": "cta",
+      "title": "Test a Sample on Your Line",
+      "lead": "Request a sample or visit our factory in Tangerang. WhatsApp +62 831-6591-3330."
+    }
+  ]
+}
