@@ -1,0 +1,77 @@
+{
+  "id": "20261221-1000",
+  "topic": "Minta sampel dulu: cara menguji bulu sikat di lini produksi Anda",
+  "created": "2026-12-21T03:00:38.233Z",
+  "lang": "en",
+  "caption": "Before you commit to a full order, test it on your own line. 🧪\n\nAt PT Indofilament Global Plastic, we encourage every buyer to request a sample first. Run it through your brush heads, tufting machines, and trimming process, then compare the results with your current bristles.\n\nWhat to check:\n✔ Diameter and length to match your specification\n✔ Stiffness for your target brush feel\n✔ Color match, including our Gold Series finishes (Bright Gold and Copper Gold)\n✔ Consistent performance across the full run\n\nOur nylon filament is produced on modern machines, and every batch goes through quality control before shipping, so what you test is what you can reorder with confidence. Custom diameter, length, stiffness, and colors are available, and we support OEM and private label projects.\n\nRequest a sample via WhatsApp +62 831-6591-3330 or DM us. Visit us at Jl. Perancis No.79, Dadap, Tangerang, or see more at indofilamentglobalplastic.com.\n\n#broomfilament #brushfilament #nylonfilament #broommanufacturer #madeinindonesia #privatelabel #OEM #goldseries",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Sample Request",
+      "title": "Test Before You *Commit*",
+      "lead": "Run our bristles on your own line before placing a full order.",
+      "bg": "brush-hero"
+    },
+    {
+      "type": "points",
+      "kicker": "",
+      "title": "What to check on your line",
+      "items": [
+        {
+          "t": "Diameter and length",
+          "d": "Measure against your specification and confirm it fits your machine."
+        },
+        {
+          "t": "Stiffness",
+          "d": "Test the bristle feel on your brush head and tufting process."
+        },
+        {
+          "t": "Color match",
+          "d": "Compare with your reference color, including Gold Series finishes."
+        },
+        {
+          "t": "Consistent performance",
+          "d": "Check how bristles hold and trim across your full production run."
+        }
+      ],
+      "bg": ""
+    },
+    {
+      "type": "photo",
+      "kicker": "",
+      "title": "Request a sample from our factory",
+      "lead": "Tell us your diameter, length, stiffness, and color needs. We will prepare samples for your review.",
+      "photo": "custom-samples"
+    },
+    {
+      "type": "stats",
+      "kicker": "",
+      "title": "Consistent from batch to batch",
+      "stats": [
+        {
+          "big": "Feb 2026",
+          "small": "full operation with modern machines"
+        },
+        {
+          "big": "5 tons",
+          "small": "daily production capacity"
+        },
+        {
+          "big": "Batch",
+          "small": "consistent diameter and length"
+        },
+        {
+          "big": "QC",
+          "small": "checked before every shipment"
+        }
+      ],
+      "note": "Samples available on request. Factory visits welcome.",
+      "bg": "factory-hall"
+    },
+    {
+      "type": "cta",
+      "title": "Request Your Sample Today",
+      "lead": "WhatsApp +62 831-6591-3330 or DM us. Visit us at Jl. Perancis No.79, Dadap, Tangerang."
+    }
+  ]
+}
