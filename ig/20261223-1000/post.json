@@ -1,0 +1,77 @@
+{
+  "id": "20261223-1000",
+  "topic": "Diameter, panjang, dan kekakuan filamen: menyesuaikan dengan jenis sikat",
+  "created": "2026-12-23T03:00:43.265Z",
+  "lang": "en",
+  "caption": "Not every brush bristle is the same. The right diameter, length and stiffness decide how a brush cleans, sweeps or paints, so we tune each filament to its end use. 🧹🪥\n\nA stiff floor brush needs a different filament than a dish brush, a paint brush or a nail brush. At PT Indofilament Global Plastic, we start from your brush type and adjust:\n\n• Diameter for the scrubbing force you need\n• Length that suits your brush head and handle design\n• Stiffness, from firm industrial filament to softer, gentle-touch options\n• Color: standard shades, custom colors, or Gold Series with pearl finish\n\nOur nylon filament is produced on modern machines, and every batch passes quality control before shipping, so diameter, length and stiffness stay consistent from batch to batch. Specifications are agreed per project and confirmed with a sample first.\n\nWhether you make brooms, brushes or private label products, we can produce custom and OEM filament for your line.\n\nRequest a sample via WhatsApp +62 831-6591-3330 or DM us. Visit us at Jl. Perancis No.79, Dadap, Tangerang.\n\n#broomfilament #brushfilament #nylonfilament #broommanufacturer #brushmanufacturer #madeinindonesia #privatelabel #OEM #goldseries #B2B",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Filament Engineering",
+      "title": "Tuned to *Your Brush*: Diameter, Length, Stiffness",
+      "lead": "We match filament diameter, length and stiffness to the brush it will become.",
+      "bg": "brush-hero"
+    },
+    {
+      "type": "points",
+      "kicker": "How We Tune It",
+      "title": "*Three Settings*, One Goal",
+      "items": [
+        {
+          "t": "Diameter",
+          "d": "Thickness set for the scrubbing force each brush needs."
+        },
+        {
+          "t": "Length",
+          "d": "Trim length fits the brush head, handle design and bristle coverage."
+        },
+        {
+          "t": "Stiffness",
+          "d": "Firm for floor and industrial brushes, softer for kitchen and makeup use."
+        },
+        {
+          "t": "Color & Finish",
+          "d": "Standard colors, custom shades, or Gold Series with pearl finish."
+        }
+      ],
+      "bg": "bristle-trio"
+    },
+    {
+      "type": "stats",
+      "kicker": "",
+      "title": "What Each *Brush Needs*",
+      "stats": [
+        {
+          "big": "Floor",
+          "small": "Firm filament for hard scrubbing"
+        },
+        {
+          "big": "Dish",
+          "small": "Medium stiffness, gentle use"
+        },
+        {
+          "big": "Paint",
+          "small": "Fine diameter for smooth strokes"
+        },
+        {
+          "big": "Nail",
+          "small": "Soft filament for delicate work"
+        }
+      ],
+      "note": "Specifications are agreed per project and confirmed with a sample before production.",
+      "bg": "filament-colors"
+    },
+    {
+      "type": "photo",
+      "kicker": "Quality Control",
+      "title": "*Confirmed* Before Every Shipment",
+      "lead": "Each batch is checked so diameter, length and stiffness stay consistent from batch to batch.",
+      "photo": "factory-floor"
+    },
+    {
+      "type": "cta",
+      "title": "Send Us Your *Brush Specs*",
+      "lead": "Tell us your brush type and we will match diameter, length and stiffness. Request a sample today."
+    }
+  ]
+}
