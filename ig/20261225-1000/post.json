@@ -1,0 +1,77 @@
+{
+  "id": "20261225-1000",
+  "topic": "Di balik layar pabrik: dari mesin filamen ke gudang",
+  "created": "2026-12-25T03:00:38.842Z",
+  "lang": "en",
+  "caption": "Ever wondered what happens between the filament machine and the warehouse door? 🏭\n\nAt PT Indofilament Global Plastic, every step is handled with care. Our nylon filament is produced on modern machines that have been in full operation since February 2026. Each process is carried out carefully and inspected along the way. Before anything leaves the factory, products must pass our quality control (QC). Approved stock then moves to our warehouse, ready for domestic and export orders.\n\nOur goal is simple: diameter, length, stiffness, and color stay consistent from batch to batch, so your brooms and brushes perform the same way every time.\n\nWant to see it for yourself? You are welcome to visit our factory in Tangerang, or we can send samples for your evaluation.\n\nRequest a sample via WhatsApp +62 831-6591-3330 or DM us 📩\n\n#broomfilament #brushfilament #nylonfilament #broommanufacturer #brushmanufacturer #madeinindonesia #OEM #privatelabel #factorytour #exporter",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Behind the scenes",
+      "title": "Inside *Our Factory*: From Filament Line to Warehouse",
+      "lead": "A look at how nylon filament is made, checked, and stored before it ships worldwide.",
+      "bg": "factory-hall"
+    },
+    {
+      "type": "points",
+      "kicker": "The process",
+      "title": "Step by Step on the Line",
+      "items": [
+        {
+          "t": "Modern filament machines",
+          "d": "Nylon filament runs on modern machines, fully operating since Feb 2026."
+        },
+        {
+          "t": "Careful hands-on checks",
+          "d": "Every process is carried out carefully and inspected at each stage."
+        },
+        {
+          "t": "Quality control first",
+          "d": "Products must pass quality control (QC) before they leave the factory."
+        },
+        {
+          "t": "Stored and ready to ship",
+          "d": "Approved stock moves to our warehouse for domestic and export orders."
+        }
+      ],
+      "bg": "factory-floor"
+    },
+    {
+      "type": "photo",
+      "kicker": "Warehouse",
+      "title": "Ready for Domestic and Export",
+      "lead": "Finished filament is stored in our warehouse, ready for domestic and export orders.",
+      "photo": "warehouse"
+    },
+    {
+      "type": "stats",
+      "kicker": "Consistency",
+      "title": "Built to Stay *Consistent*",
+      "stats": [
+        {
+          "big": "Feb 2026",
+          "small": "Full operation of modern lines"
+        },
+        {
+          "big": "Nylon",
+          "small": "Filament produced in every batch"
+        },
+        {
+          "big": "Batch",
+          "small": "Same diameter, length, stiffness"
+        },
+        {
+          "big": "QC",
+          "small": "Checked before every shipment"
+        }
+      ],
+      "note": "Consistent quality from batch to batch.",
+      "bg": "factory-hanging"
+    },
+    {
+      "type": "cta",
+      "title": "Visit Our Factory or Request Samples",
+      "lead": "Tour our Tangerang plant or request a sample via WhatsApp +62 831-6591-3330 or DM us."
+    }
+  ]
+}
